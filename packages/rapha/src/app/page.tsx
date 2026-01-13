@@ -37,7 +37,7 @@ export default function ProfilePage() {
             {/* Avatar */}
             <div className="w-24 h-24 rounded-full border-2 border-white overflow-hidden">
               <img 
-                src="https://api.dicebear.com/7.x/avataaars/svg?seed=Raphthelight" 
+                src="https://cdn.discordapp.com/attachments/1423232129336213506/1440746548014354512/Raphthelight_Wayfinder.webp?ex=69672108&is=6965cf88&hm=68f9565153564181924bb10e571a3ff0c67d623542ba53c2941abc4560bfe0e8&" 
                 alt="Profile"
                 className="w-full h-full object-cover"
               />
@@ -120,4 +120,5 @@ export default function ProfilePage() {
     </div>
   );
 }
+
 
